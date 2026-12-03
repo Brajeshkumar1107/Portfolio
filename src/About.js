@@ -56,7 +56,7 @@ const About = () => (
 
             <p className="about-text">
               I'm a C++ Developer with 1+ year of professional experience designing and
-              building software at YourDOST, working with Modern C++, the STL, object-oriented
+              building software at DVK Software Pvt. Ltd., working with Modern C++, the STL, object-oriented
               design, data structures, and Linux-based development tooling.
             </p>
             <p className="about-text">

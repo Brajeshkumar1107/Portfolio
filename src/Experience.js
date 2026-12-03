@@ -2,11 +2,11 @@ import React from 'react';
 
 const experiences = [
   {
-    company: 'YourDOST',
-    logoTop: 'Your',
-    logoBottom: 'DOST',
+    company: 'DVK Software Pvt. Ltd.',
+    logoTop: 'DVK',
+    logoBottom: 'Software',
     role: 'C++ Developer',
-    duration: 'Jan 2026 - Present',
+    duration: 'Sept 2025 - Nov 2026',
     period: 'Full-time',
     accent: 'blue',
     description:
