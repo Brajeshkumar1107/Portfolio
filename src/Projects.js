@@ -2,169 +2,131 @@ import React, { useState } from 'react';
 
 const FILTERS = [
   { id: 'all', label: 'All Projects', icon: 'fas fa-th-large' },
-  { id: 'backend', label: 'Backend', icon: 'fas fa-server' },
-  { id: 'android', label: 'Android', icon: 'fas fa-mobile-screen-button' },
-  { id: 'others', label: 'Others', icon: 'fas fa-ellipsis' },
+  { id: 'systems', label: 'Systems', icon: 'fas fa-microchip' },
+  { id: 'applications', label: 'Applications', icon: 'fas fa-window-maximize' },
+  { id: 'dsa', label: 'DSA & Algorithms', icon: 'fas fa-sitemap' },
 ];
 
 const PROJECTS = [
   {
-    id: 'notification-hub',
-    title: 'Notification Hub',
-    tag: 'Backend Project',
-    category: 'backend',
+    id: 'task-scheduler',
+    title: 'High-Performance Task Scheduler',
+    tag: 'Systems Project',
+    category: 'systems',
     accent: 'blue',
-    icon: 'fas fa-bell',
+    icon: 'fas fa-list-check',
     description:
-      'An event-driven notification platform supporting Email, SMS, and WhatsApp communication workflows with asynchronous message processing and failure handling.',
+      'A multithreaded task scheduler that runs thousands of queued jobs using a fixed-size thread pool, priority-aware scheduling, and graceful shutdown.',
     highlights: [
-      'Event-driven delivery with Kafka',
-      'Retry & failure-handling workflows',
-      'RESTful APIs & audit logging',
-      'Dockerized & JUnit tested services',
+      'Fixed-size thread pool with condition variables',
+      'Priority-based job queue and scheduling',
+      'Clean shutdown with no leaked or detached threads',
+      'Throughput benchmarked under sustained load',
     ],
-    tech: ['Java', 'Spring Boot', 'Kafka', 'MySQL', 'Docker', 'JUnit'],
-    codeUrl: 'https://github.com/Brajeshkumar1107/PRD-Alerting-Notification-Platform',
-    demoUrl: 'https://github.com/Brajeshkumar1107/PRD-Alerting-Notification-Platform',
+    tech: ['C++17', 'STL', 'Multithreading', 'CMake', 'Google Test'],
+    codeUrl: 'https://github.com/Brajeshkumar1107',
+    demoUrl: 'https://github.com/Brajeshkumar1107',
   },
   {
-    id: 'codearena',
-    title: 'CodeArena Compiler Platform',
-    tag: 'Full Stack Project',
-    category: 'backend',
+    id: 'memory-allocator',
+    title: 'Custom Memory Allocator',
+    tag: 'Systems Project',
+    category: 'systems',
     accent: 'green',
+    icon: 'fas fa-memory',
+    description:
+      'A pooled memory allocator designed to cut allocation overhead and reduce fragmentation for small, high-frequency allocations.',
+    highlights: [
+      'Pool and free-list based allocation strategy',
+      'Lower overhead than the general-purpose allocator',
+      'Valgrind-verified, leak-free operation',
+      'Benchmarked against standard malloc/free',
+    ],
+    tech: ['C++17', 'Memory Management', 'Valgrind', 'CMake'],
+    codeUrl: 'https://github.com/Brajeshkumar1107',
+    demoUrl: 'https://github.com/Brajeshkumar1107',
+  },
+  {
+    id: 'http-server',
+    title: 'Multithreaded HTTP Server',
+    tag: 'Systems Project',
+    category: 'systems',
+    accent: 'purple',
+    icon: 'fas fa-server',
+    description:
+      'A lightweight HTTP/1.1 server built on POSIX sockets with a thread pool, request parsing, and static file serving.',
+    highlights: [
+      'POSIX sockets and HTTP request parsing',
+      'Thread pool handling concurrent connections',
+      'Static file serving with correct MIME types',
+      'Load-tested with concurrent clients',
+    ],
+    tech: ['C++17', 'Sockets', 'Multithreading', 'Linux'],
+    codeUrl: 'https://github.com/Brajeshkumar1107',
+    demoUrl: 'https://github.com/Brajeshkumar1107',
+  },
+  {
+    id: 'cp-toolkit',
+    title: 'Competitive Programming Toolkit',
+    tag: 'DSA Project',
+    category: 'dsa',
+    accent: 'blue',
     icon: 'fas fa-code',
     description:
-      'A full-stack code compilation and execution platform with isolated Docker-based runtimes, a live web interface, REST APIs for submission, execution, and result retrieval, and status tracking.',
+      'A personal C++ library of reusable data structures and algorithms, built and refined while solving 500+ competitive programming problems.',
     highlights: [
-      'Docker-isolated execution workflows',
-      'Live web frontend with real-time result tracking',
-      'RESTful API + validation & exception handling',
-      'MySQL metadata persistence',
+      'Segment trees, DSU, and graph algorithms',
+      'Fast I/O and reusable competitive templates',
+      'Clean, well-tested C++ implementations',
+      'Applied across 500+ DSA problems',
     ],
-    tech: ['Java', 'Spring Boot', 'Docker', 'MySQL', 'REST APIs'],
-    codeUrl: 'https://github.com/Brajeshkumar1107/Code-Arena',
-    demoUrl: 'https://code-arena-frontend-two.vercel.app/',
+    tech: ['C++17', 'STL', 'Algorithms', 'Data Structures'],
+    codeUrl: 'https://github.com/Brajeshkumar1107',
+    demoUrl: 'https://github.com/Brajeshkumar1107',
   },
   {
-    id: 'notification-platform',
-    title: 'PRD Alerting & Notification Platform',
-    tag: 'Backend Project',
-    category: 'backend',
-    accent: 'purple',
-    icon: 'fas fa-bullhorn',
-    description:
-      'A scalable alerting and notification platform built with Java and Spring Boot to deliver reliable, event-driven notifications across multiple channels.',
-    highlights: [
-      'Event-driven notification delivery',
-      'Configurable alerting rules',
-      'RESTful APIs with Spring Boot',
-      'Reliable retry & failure handling',
-    ],
-    tech: ['Java', 'Spring Boot', 'REST APIs', 'MySQL'],
-    codeUrl: 'https://github.com/Brajeshkumar1107/PRD-Alerting-Notification-Platform',
-    demoUrl: 'https://github.com/Brajeshkumar1107/PRD-Alerting-Notification-Platform',
-  },
-  {
-    id: 'connect4',
-    title: 'Connect4 Game',
-    tag: 'Full Stack Project',
-    category: 'backend',
-    accent: 'blue',
-    icon: 'fas fa-gamepad',
-    description:
-      'A full-stack Connect4 game with a Go-powered backend and a TypeScript React frontend, featuring real-time interactive gameplay.',
-    highlights: [
-      'Game logic & move validation in Go',
-      'Interactive TypeScript frontend',
-      'RESTful API communication',
-      'Clean, responsive game UI',
-    ],
-    tech: ['Go', 'TypeScript', 'React', 'REST APIs'],
-    codeUrl: 'https://github.com/Brajeshkumar1107/Emitrr-Assignment-Backend',
-    demoUrl: 'https://emitrr-assignment-frontend.vercel.app',
-  },
-  {
-    id: 'ecommerce',
-    title: 'Full Stack E-Commerce',
-    tag: 'Internship Project',
-    category: 'backend',
+    id: 'file-indexer',
+    title: 'CLI File Indexer',
+    tag: 'Application Project',
+    category: 'applications',
     accent: 'green',
-    icon: 'fas fa-cart-shopping',
+    icon: 'fas fa-folder-tree',
     description:
-      'A full-stack e-commerce application built during the Code Alpha internship, allowing users to browse products, manage carts and place orders.',
+      'A command-line tool that recursively indexes files and supports fast keyword search across large directory trees.',
     highlights: [
-      'Product browsing & cart management',
-      'User authentication & orders',
-      'Full-stack TypeScript architecture',
-      'Responsive shopping experience',
+      'Recursive traversal with std::filesystem',
+      'Inverted index for fast keyword lookup',
+      'Ranked search results',
+      'CMake build with unit tests',
     ],
-    tech: ['TypeScript', 'React', 'Node.js', 'REST APIs'],
-    codeUrl: 'https://github.com/Brajeshkumar1107/Full-stack-e-commerce',
-    demoUrl: 'https://github.com/Brajeshkumar1107/Full-stack-e-commerce',
+    tech: ['C++17', 'STL', 'std::filesystem', 'CMake'],
+    codeUrl: 'https://github.com/Brajeshkumar1107',
+    demoUrl: 'https://github.com/Brajeshkumar1107',
   },
   {
-    id: 'config-server',
-    title: 'Microservices Config Server',
-    tag: 'Backend Project',
-    category: 'backend',
+    id: 'design-patterns',
+    title: 'Design Patterns in Modern C++',
+    tag: 'Application Project',
+    category: 'applications',
     accent: 'purple',
-    icon: 'fas fa-gears',
+    icon: 'fas fa-cubes',
     description:
-      'A centralized configuration server for microservices, managing externalized configuration across distributed services with Spring Cloud Config.',
+      'A reference implementation of classic design patterns written with idiomatic Modern C++, complete with examples and unit tests.',
     highlights: [
-      'Centralized config management',
-      'Spring Cloud Config integration',
-      'Environment-specific properties',
-      'Supports distributed microservices',
+      'Creational, structural, and behavioral patterns',
+      'Modern C++ idioms and smart pointers',
+      'Unit-tested reference examples',
+      'Clean, documented codebase',
     ],
-    tech: ['Java', 'Spring Boot', 'Spring Cloud', 'Microservices'],
-    codeUrl: 'https://github.com/Brajeshkumar1107/config-server',
-    demoUrl: 'https://github.com/Brajeshkumar1107/config-server',
-  },
-  {
-    id: 'android-app',
-    title: 'Android App',
-    tag: 'Android Project',
-    category: 'android',
-    accent: 'green',
-    icon: 'fas fa-mobile-screen-button',
-    description:
-      'An Android application built in Java during the CodeClause internship, focusing on a clean UI and smooth user experience.',
-    highlights: [
-      'Native Android development in Java',
-      'Clean, intuitive user interface',
-      'Activity & layout management',
-      'Responsive mobile experience',
-    ],
-    tech: ['Java', 'Android', 'XML'],
-    codeUrl: 'https://github.com/Brajeshkumar1107/CodeClauseInternship_ProjectName',
-    demoUrl: 'https://github.com/Brajeshkumar1107/CodeClauseInternship_ProjectName',
-  },
-  {
-    id: 'portfolio',
-    title: 'Portfolio Website',
-    tag: 'Personal Project',
-    category: 'others',
-    accent: 'purple',
-    icon: 'fas fa-user',
-    description:
-      'A modern, responsive personal portfolio website showcasing my projects, skills and experience with smooth animations and a clean design.',
-    highlights: [
-      'Responsive, mobile-first design',
-      'Smooth scroll & animations',
-      'Reusable React components',
-      'Modern, accessible UI',
-    ],
-    tech: ['React', 'JavaScript', 'CSS3', 'Bootstrap'],
-    codeUrl: 'https://github.com/Brajeshkumar1107/Portfolio',
-    demoUrl: 'https://portfolio-eight-steel-57.vercel.app',
+    tech: ['C++17', 'OOP', 'Design Patterns', 'Google Test'],
+    codeUrl: 'https://github.com/Brajeshkumar1107',
+    demoUrl: 'https://github.com/Brajeshkumar1107',
   },
 ];
 
 const BUILD_STATS = [
   { number: '30+', label: 'Repositories on GitHub', icon: 'fas fa-folder-open', color: 'blue' },
-  { number: '8', label: 'Featured Projects', icon: 'fas fa-star', color: 'green' },
+  { number: '6', label: 'Featured Projects', icon: 'fas fa-star', color: 'green' },
   { number: '15+', label: 'Technologies Worked With', icon: 'fas fa-code', color: 'purple' },
   { number: '100%', label: 'Passion for Building', icon: 'fas fa-heart', color: 'orange' },
 ];
@@ -204,7 +166,7 @@ const Projects = () => {
             Projects That <span className="text-accent">Solve Problems</span>
           </h2>
           <p className="section-subtitle">
-            A selection of projects where I applied my skills to build impactful and real-world solutions.
+            A selection of systems and application projects where I used Modern C++ to build fast, reliable software.
           </p>
         </div>
 
@@ -315,7 +277,7 @@ const Projects = () => {
             <div>
               <h5 className="build-title">Always Building, Always Learning</h5>
               <p className="build-text">
-                I enjoy turning ideas into meaningful products and continuously exploring new technologies.
+                I enjoy turning ideas into efficient software and continuously exploring deeper parts of C++ and systems programming.
               </p>
             </div>
           </div>

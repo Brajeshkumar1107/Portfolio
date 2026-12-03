@@ -18,13 +18,13 @@ const Hero = ({ displayText, handleDownload, downloadState }) => (
             <span className="hero-role-icon">
               <i className="fas fa-laptop-code"></i>
             </span>
-            Java Backend Engineer &amp; Full Stack Developer
+            C++ Developer &amp; Software Engineer
           </h2>
           <p className="lead hero-lead mb-4 selectable-text">
-            Java Backend Engineer with 1+ year of experience building and supporting
-            enterprise applications with Java, Spring Boot, REST APIs, and Microservices.
-            Passionate about clean architecture, reliable APIs, and solving
-            real-world problems with maintainable code.
+            C++ Developer with 1+ year of experience building reliable, high-performance
+            software using Modern C++, the STL, data structures, and Linux tooling.
+            Passionate about clean code, performance optimization, and solving
+            real-world problems with efficient, maintainable solutions.
           </p>
 
           <div className="hero-cta mb-4">

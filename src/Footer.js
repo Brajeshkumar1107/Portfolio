@@ -10,12 +10,12 @@ const QUICK_LINKS = [
 ];
 
 const SKILLS = [
-  { label: 'Java', icon: 'fab fa-java' },
-  { label: 'Spring Boot', icon: 'fas fa-leaf' },
-  { label: 'MySQL', icon: 'fas fa-database' },
-  { label: 'Docker', icon: 'fab fa-docker' },
-  { label: 'AWS', icon: 'fab fa-aws' },
-  { label: 'REST APIs', icon: 'fas fa-code' },
+  { label: 'C++17', icon: 'fas fa-code' },
+  { label: 'STL', icon: 'fas fa-layer-group' },
+  { label: 'CMake', icon: 'fas fa-hammer' },
+  { label: 'Linux', icon: 'fab fa-linux' },
+  { label: 'Multithreading', icon: 'fas fa-microchip' },
+  { label: 'GDB', icon: 'fas fa-bug' },
 ];
 
 const scrollTo = (e, id) => {
@@ -99,7 +99,7 @@ const Footer = () => {
               <span className="footer-brand-name">Bra<span className="text-accent">jesh</span></span>
             </a>
             <p className="footer-brand-desc">
-              Building scalable solutions, learning continuously, and turning ideas into reality.
+              C++ developer building fast, reliable software with Modern C++ and a focus on performance.
             </p>
             <div className="footer-socials">
               <a href="https://github.com/Brajeshkumar1107" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
@@ -108,7 +108,7 @@ const Footer = () => {
               <a href="https://www.linkedin.com/in/brajeshsharma1107/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
                 <i className="fab fa-linkedin-in"></i>
               </a>
-              <a href="https://portfolio-eight-steel-57.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Portfolio" title="Portfolio">
+              <a href="https://www.brajesh.cyou" target="_blank" rel="noopener noreferrer" aria-label="Portfolio" title="Portfolio">
                 <i className="fas fa-globe"></i>
               </a>
               <a href="mailto:brajeshsharma112004@gmail.com" aria-label="Email" title="Email">

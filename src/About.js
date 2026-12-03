@@ -51,19 +51,19 @@ const About = () => (
             </div>
 
             <h3 className="about-subtitle">
-              Building reliable backend systems with Java &amp; Spring Boot
+              Building fast, reliable software with Modern C++
             </h3>
 
             <p className="about-text">
-              I'm a Java Backend Engineer with 1 year of full-time experience developing
-              and supporting enterprise applications using Java, Spring Boot, J2EE, JDBC,
-              JPA, REST APIs, and MySQL at YourDOST.
+              I'm a C++ Developer with 1+ year of professional experience designing and
+              building software at YourDOST, working with Modern C++, the STL, object-oriented
+              design, data structures, and Linux-based development tooling.
             </p>
             <p className="about-text">
-              Experienced in backend development, application debugging, log analysis,
-              defect resolution, API troubleshooting, automated testing, and microservices.
-              Strong understanding of SQL, OOP, SDLC, Agile, and backend architecture with
-              hands-on experience building reliable and maintainable backend services.
+              Experienced in performance optimization, debugging with GDB and Valgrind,
+              memory management, and multithreaded programming. Strong foundations in DSA,
+              OOP, design patterns, and system design, with a focus on writing clean,
+              efficient, and maintainable code.
             </p>
 
             <div className="about-feature-row">
@@ -72,8 +72,8 @@ const About = () => (
                   <i className="fas fa-shield-alt"></i>
                 </div>
                 <div className="feature-content">
-                  <h5>Scalable &amp; Reliable</h5>
-                  <p>Robust APIs designed for growth, performance and reliability</p>
+                  <h5>Performance &amp; Efficiency</h5>
+                  <p>Writing optimized C++ with a focus on speed and resource usage</p>
                 </div>
               </div>
               <div className="feature-item">

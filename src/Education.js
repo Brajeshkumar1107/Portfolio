@@ -20,15 +20,15 @@ const EDUCATION = [
 ];
 
 const CERTIFICATIONS = [
-  { title: 'DSA Using Java', issuer: 'NPTEL', icon: 'fas fa-certificate' },
+  { title: 'DSA Using C++', issuer: 'NPTEL', icon: 'fas fa-certificate' },
   { title: 'SQL for Data Analytics', issuer: 'Internshala', icon: 'fas fa-database' },
-  { title: 'Spring Boot', issuer: 'LinkedIn Learning', icon: 'fas fa-leaf' },
+  { title: 'Modern C++ Programming', issuer: 'LinkedIn Learning', icon: 'fas fa-code' },
 ];
 
 const ACHIEVEMENTS = [
-  { text: 'Solved 500+ DSA problems across coding platforms', icon: 'fas fa-code' },
-  { text: 'Developed and integrated RESTful APIs for mobile and enterprise workflows', icon: 'fas fa-server' },
-  { text: 'Improved backend reliability by debugging issues and implementing scalable solutions', icon: 'fas fa-shield-halved' },
+  { text: 'Solved 500+ DSA problems in C++ across coding platforms', icon: 'fas fa-code' },
+  { text: 'Built and optimized C++ modules for performance-critical application workflows', icon: 'fas fa-microchip' },
+  { text: 'Improved software reliability by profiling and fixing memory issues with GDB and Valgrind', icon: 'fas fa-shield-halved' },
 ];
 
 const Education = () => (

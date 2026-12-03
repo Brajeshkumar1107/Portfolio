@@ -5,13 +5,13 @@ const experiences = [
     company: 'YourDOST',
     logoTop: 'Your',
     logoBottom: 'DOST',
-    role: 'Java Developer',
+    role: 'C++ Developer',
     duration: 'Jan 2026 - Present',
     period: 'Full-time',
     accent: 'blue',
     description:
-      'Developing and maintaining scalable backend services using Java, Spring Boot, Spring JDBC, REST APIs, and MySQL. Designing RESTful APIs for appointment booking, business workflows, and multi-channel notifications. Debugging production issues, improving reliability, and collaborating with cross-functional teams using Agile practices.',
-    technologies: ['Java', 'Spring Boot', 'Spring JDBC', 'REST APIs', 'MySQL', 'JUnit', 'Mockito'],
+      'Developing and maintaining high-performance software modules in Modern C++ (C++17/20), focusing on performance, reliability, and clean design. Implementing features using STL, object-oriented design, and multithreading. Profiling and debugging with GDB and Valgrind, optimizing memory usage, and collaborating with cross-functional teams using Agile practices.',
+    technologies: ['C++17/20', 'STL', 'Multithreading', 'GDB', 'Valgrind', 'CMake', 'Linux'],
   },
   {
     company: 'Netlink',
@@ -22,16 +22,16 @@ const experiences = [
     period: '4 Months',
     accent: 'blue',
     description:
-      'Developed backend modules for enterprise IDP and Gateway projects using Spring Boot and JPA Criteria API. Implemented Spring Cloud Gateway for secure request routing and created an HTML-to-PDF module. Increased automated test coverage from 30% to 96% using JUnit and Mockito.',
-    technologies: ['Java', 'Spring Boot', 'Spring Cloud Gateway', 'JPA', 'MySQL', 'JUnit', 'Mockito'],
+      'Contributed to C++ software development for enterprise applications, implementing modules with object-oriented design and STL. Wrote and maintained unit tests, fixed memory and logic bugs, and participated in code reviews. Improved code quality and reliability through debugging, refactoring, and automated testing practices.',
+    technologies: ['C++', 'STL', 'OOP', 'Unit Testing', 'Git', 'Linux'],
   },
 ];
 
 const EXP_STATS = [
-  { number: '1+', label: 'Year of Full-time Experience', icon: 'fas fa-briefcase', color: 'blue' },
+  { number: '1+', label: 'Year of C++ Experience', icon: 'fas fa-briefcase', color: 'blue' },
   { number: '2', label: 'Companies Worked With', icon: 'fas fa-building', color: 'green' },
   { number: '10+', label: 'Projects Contributed To', icon: 'fas fa-code', color: 'purple' },
-  { number: '96%', label: 'Test Coverage Achieved', icon: 'fas fa-vial', color: 'orange' },
+  { number: '500+', label: 'DSA Problems Solved', icon: 'fas fa-laptop-code', color: 'orange' },
   { number: 'Always', label: 'Building Better Solutions', icon: 'fas fa-chart-line', color: 'blue' },
 ];
 
@@ -47,7 +47,7 @@ const Experience = () => (
           My <span className="text-accent">Professional</span> Journey
         </h2>
         <p className="section-subtitle">
-          A timeline of my professional experience, where I've contributed, learned and grown as a backend engineer.
+          A timeline of my professional experience, where I've contributed, learned and grown as a C++ developer.
         </p>
       </div>
 

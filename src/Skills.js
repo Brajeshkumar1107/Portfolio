@@ -1,33 +1,33 @@
 import React from 'react';
 
 const TECHNICAL_SKILLS = [
-  { name: 'Java (8/11/17)', level: 92, icon: 'fab fa-java' },
-  { name: 'Spring Boot', level: 90, icon: 'fas fa-leaf' },
-  { name: 'Spring MVC / Data JPA', level: 88, icon: 'fas fa-code-branch' },
-  { name: 'RESTful APIs', level: 90, icon: 'fas fa-server' },
-  { name: 'MySQL / SQL', level: 85, icon: 'fas fa-database' },
-  { name: 'Microservices & Spring Cloud', level: 82, icon: 'fas fa-sitemap' },
+  { name: 'C++ (C++11/14/17/20)', level: 92, icon: 'fas fa-code' },
+  { name: 'STL & Templates', level: 90, icon: 'fas fa-layer-group' },
+  { name: 'Data Structures & Algorithms', level: 90, icon: 'fas fa-diagram-project' },
+  { name: 'Object-Oriented Design', level: 88, icon: 'fas fa-cube' },
+  { name: 'Multithreading & Concurrency', level: 82, icon: 'fas fa-microchip' },
+  { name: 'Memory Management', level: 85, icon: 'fas fa-memory' },
 ];
 
 const TOOLS = [
-  { name: 'IntelliJ IDEA', icon: 'fas fa-lightbulb' },
-  { name: 'VS Code', icon: 'fas fa-laptop-code' },
-  { name: 'Postman', icon: 'fas fa-paper-plane' },
+  { name: 'GCC / Clang', icon: 'fas fa-gears' },
+  { name: 'CMake / Make', icon: 'fas fa-hammer' },
+  { name: 'GDB', icon: 'fas fa-bug' },
+  { name: 'Valgrind', icon: 'fas fa-magnifying-glass' },
+  { name: 'Git & GitHub', icon: 'fab fa-github' },
+  { name: 'VS Code / CLion', icon: 'fas fa-laptop-code' },
+  { name: 'Linux / Bash', icon: 'fab fa-linux' },
   { name: 'Docker', icon: 'fab fa-docker' },
-  { name: 'Maven', icon: 'fas fa-cubes' },
-  { name: 'JUnit 5', icon: 'fas fa-vial' },
-  { name: 'Mockito', icon: 'fas fa-flask' },
-  { name: 'Git & GitHub Actions', icon: 'fab fa-github' },
-  { name: 'Linux', icon: 'fab fa-linux' },
-  { name: 'Kafka', icon: 'fas fa-stream' },
-  { name: 'JWT Auth', icon: 'fas fa-key' },
-  { name: 'Swagger', icon: 'fas fa-file-code' },
+  { name: 'Google Test (gtest)', icon: 'fas fa-vial' },
+  { name: 'CI/CD', icon: 'fas fa-code-branch' },
+  { name: 'SQL / MySQL', icon: 'fas fa-database' },
+  { name: 'REST APIs', icon: 'fas fa-server' },
 ];
 
 const CORE_STRENGTHS = [
   { name: 'Problem Solving', icon: 'fas fa-puzzle-piece' },
-  { name: 'Clean Code', icon: 'fas fa-code' },
-  { name: 'System / API Design', icon: 'fas fa-sitemap' },
+  { name: 'Clean & Efficient Code', icon: 'fas fa-code' },
+  { name: 'System Design', icon: 'fas fa-sitemap' },
   { name: 'Agile & SDLC', icon: 'fas fa-clipboard-list' },
 ];
 
@@ -47,7 +47,7 @@ const Skills = () => (
           <span>MY SKILLS</span>
         </div>
         <h2 className="section-title">Skills &amp; Expertise</h2>
-        <p className="section-subtitle">Java, Spring Boot, Microservices, and modern tooling — building scalable, efficient and reliable applications end-to-end.</p>
+        <p className="section-subtitle">Modern C++, STL, systems programming, and development tooling — building high-performance, efficient and reliable software.</p>
       </div>
 
       <div className="row g-4">
